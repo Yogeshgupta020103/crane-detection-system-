@@ -1,0 +1,288 @@
+2026-12-14 09:55:44 service started (pid 2536)  rule=FARTHER limit=10.0 m  relay=dry run
+2026-12-14 09:55:48 model loaded: best (1).pt
+2026-12-15 11:19:26 service started (pid 12024)  rule=FARTHER limit=10.0 m  output=dry run
+[ WARN:0@30.134] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30101.864000 ms
+2026-12-15 11:20:42 model loaded: best (1).pt
+[ WARN:0@116.627] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@128.093] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30097.243000 ms
+[ WARN:0@213.664] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@224.997] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30035.090000 ms
+[ WARN:0@308.546] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@320.003] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30009.074000 ms
+[ WARN:0@403.100] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@414.431] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30033.919000 ms
+[ WARN:0@497.972] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@509.389] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30113.268000 ms
+[ WARN:0@594.306] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@605.660] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30056.620000 ms
+[ WARN:0@689.924] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@701.326] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30104.371000 ms
+[ WARN:0@784.302] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@795.629] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30018.202000 ms
+[ WARN:0@879.204] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@890.570] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30069.348000 ms
+[ WARN:0@973.943] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@985.315] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30007.708000 ms
+[ WARN:0@1068.212] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1079.532] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30022.705000 ms
+[ WARN:0@1162.545] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1173.905] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30062.441000 ms
+[ WARN:0@1257.753] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1269.084] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30003.099000 ms
+[ WARN:0@1352.607] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1364.061] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30124.138000 ms
+[ WARN:0@1557.780] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1569.130] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30057.045000 ms
+[ WARN:0@1653.337] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1664.694] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30063.849000 ms
+[ WARN:0@1748.151] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1759.498] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30049.896000 ms
+[ WARN:0@1842.976] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1854.338] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30068.346000 ms
+[ WARN:0@1937.844] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@1949.330] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30100.388000 ms
+[ WARN:0@2016.157] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@2027.465] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30013.421000 ms
+[ WARN:0@2049.694] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@2060.999] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30001.603000 ms
+[ WARN:0@2194.759] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@3615.147] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 1439093.927000 ms
+[ WARN:0@3639.600] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@3669.147] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 48264.571000 ms
+[ WARN:0@3694.561] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@14485.178] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 10809320.942000 ms
+[ WARN:0@14511.304] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81413.117] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 66944066.554000 ms
+[ WARN:0@81479.134] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81466.935] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30054.737000 ms
+[ WARN:0@81513.687] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81501.531] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30096.558000 ms
+[ WARN:0@81547.023] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81534.830] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30060.725000 ms
+[ WARN:0@81580.517] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81568.337] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30059.776000 ms
+[ WARN:0@81614.126] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81601.906] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30033.038000 ms
+[ WARN:0@81708.977] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81696.781] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30056.817000 ms
+[ WARN:0@81804.487] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81792.271] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30036.465000 ms
+[ WARN:0@81900.139] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81887.899] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30012.620000 ms
+[ WARN:0@81996.058] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@81983.808] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30002.594000 ms
+[ WARN:0@82090.465] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82078.291] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30065.732000 ms
+[ WARN:0@82185.171] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82173.017] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30099.683000 ms
+[ WARN:0@82280.435] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82268.400] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30091.352000 ms
+[ WARN:0@82375.580] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82363.382] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30040.485000 ms
+[ WARN:0@82470.357] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82458.121] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30017.054000 ms
+[ WARN:0@82564.929] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82552.803] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30120.405000 ms
+[ WARN:0@82659.873] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82647.661] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30040.148000 ms
+[ WARN:0@82754.743] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82742.551] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30027.497000 ms
+[ WARN:0@82849.498] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82837.392] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30095.717000 ms
+[ WARN:0@82945.019] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@82932.870] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30104.910000 ms
+[ WARN:0@83040.426] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@83028.271] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30049.830000 ms
+[ WARN:0@83136.063] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+[ WARN:0@83123.898] global cap_ffmpeg_impl.hpp:435 _opencv_ffmpeg_interrupt_callback Stream timeout triggered after 30088.109000 ms
+[ WARN:0@83232.004] global cap.cpp:174 open VIDEOIO(CV_IMAGES): raised OpenCV exception:
+
+OpenCV(5.1.0) D:\a\opencv-python\opencv-python\opencv\modules\videoio\src\cap_images.cpp:232: error: (-5:Bad argument) CAP_IMAGES: error, expected '0?[1-9][du]' pattern, got: rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102 in function 'icvExtractPattern'
+
+
+2026-12-20 10:18:32 service started (pid 388)  rule=crane CLOSER than 3.0 m  output=plc
+2026-12-20 10:18:38 model loaded: best (1).pt
